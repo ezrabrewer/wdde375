@@ -1,1 +1,70 @@
-
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Project 3 - Responsive Web Design</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Discussion of responsive web design, analytics, and CSS preprocessing.">
+        <meta name="keywords" content="WDDE 386, Project 3, HTML, CSS">
+        <link rel="stylesheet" href="css/style.css">
+        <!-- Sass source: css/style.scss is used to generate css/style.css.
+             I used Sass through npm, then ran
+             "npm exec sass -- css/style.scss css/style.css --style=expanded --no-source-map"
+             to compile the variables, mixin, nested rules, and media queries into browser-ready CSS.
+        -->
+        <!-- <link rel="stylesheet" href="css/style.scss"> -->
+        <script src="js/menu.js" defer></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Sekuya&display=swap" rel="stylesheet">
+    </head>
+    <body id="top">
+        <header>
+            <h1>Project 3 - Responsive Web Design</h1>
+         <nav>
+            <button id="menu-btn" type="button" aria-label="Open navigation menu" aria-controls="nav-menu" aria-expanded="false">☰</button>
+            <ul id="nav-menu">
+                <li><a href="../project1/index.html">Home</a></li>
+                <li><a href="project3.html">Project 3</a></li>
+            </ul>
+        </nav>
+        <div class="breadcrumb">
+            <a href="../project1/index.html">Home</a> >
+            <span>Project 3</span>
+        </div>
+        </header>
+        <main class="two-column">
+            <section>
+                <h2>Responsive Web Design (RWD)</h2>
+                <p>Responsive web design is the practice of using HTML and CSS to adapt website content and layouts to
+                     different screen sizes and devices. Because users access websites from desktops, tablets, and 
+                     smartphones, it is important to ensure that content remains accessible and easy to use regardless 
+                     of the device being used. Responsive design has a direct impact on a website's target audience because 
+                     it provides a consistent, user-friendly experience for all visitors. Users can easily read content, 
+                     navigate pages, and interact with features without needing to zoom or scroll horizontally. Businesses 
+                     and organizations also benefit because positive user experiences can increase engagement, encourage 
+                     visitors to stay on the site longer, and potentially improve search engine optimization. Media queries 
+                     help developers create different layouts and styles for specific screen sizes using the @media rule in 
+                     CSS. In addition, the viewport meta tag gives browsers instructions on how to control the page's 
+                     dimensions and scaling, helping websites display properly on mobile devices and supporting a fully 
+                     responsive user experience.</p>
+            </section>
+            <section>
+                <h2>Google Analytics Reports</h2>
+                <p>Google Analytics provides several reports that help website owners understand what information their 
+                    target audience is accessing and how they interact with a website. Acquisition Reports show how visitors 
+                    arrive at a website, such as through search engines, social media, referrals, or direct links. This 
+                    helps identify which channels are attracting the target audience. Engagement Reports reveal how visitors 
+                    interact with content by showing which pages receive the most views, how long users stay on pages, and 
+                    what content generates the most engagement. These reports also identify pages that contain errors or 
+                    performance issues. Monetization Reports show which products, services, advertisements, or features 
+                    generate revenue and help determine what content or offerings are most valuable to users. Together, 
+                    these reports provide insight into audience interests, behavior, and preferences, helping organizations 
+                    improve content and better meet the needs of their target audience.</p>
+            </section>
+        </main>
+        <footer>
+            <a href="preprocessing.html" class="cta-btn"> Learn Preprocessing</a>
+        </footer>
+    </body>
+</html>
