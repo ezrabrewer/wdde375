@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Project 3 - CSS Preprocessing</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Discussion of responsive web design, analytics, and CSS preprocessing.">
+        <meta name="keywords" content="WDDE 386, Project 3, HTML, CSS">
+        <link rel="stylesheet" href="css/style.css">
+        <!-- Sass source: css/style.scss is used to generate css/style.css.
+             I used Sass through npm, then ran
+             "npm exec sass -- css/style.scss css/style.css --style=expanded --no-source-map"
+             to compile the variables, mixin, nested rules, and media queries into browser-ready CSS.
+        -->
+        <!-- <link rel="stylesheet" href="css/style.scss"> -->
+        <script src="js/menu.js" defer></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Sekuya&display=swap" rel="stylesheet">
+    </head>
+    <body id="top">
+        <header>
+            <h1>Project 3 - CSS Preprocessing</h1>
+          <nav>
+            <button id="menu-btn" type="button" aria-label="Open navigation menu" aria-controls="nav-menu" aria-expanded="false">☰</button>
+            <ul id="nav-menu">
+                <li><a href="../project1/index.html">Home</a></li>
+                <li><a href="project3.html">Project 3</a></li>
+            </ul>
+        </nav>
+        <div class="breadcrumb">
+            <a href="../project1/index.html">Home</a> >
+            <span>Preprocessing</span>
+        </div>
+        </header>
+        <main class="two-column">
+            <section>
+                <h2>Ways to Implement Preprocessing</h2>
+                <p>Client-side preprocessing occurs in the user's browser. The browser downloads the source files (such as LESS) 
+                    and a JavaScript compiler converts them into standard CSS after the page loads. This approach is simple to 
+                    set up because no build tools or server configuration are required. However, it can slow page performance 
+                    because the browser must perform the compilation work before rendering the page.</p>
+                <p>Server-side preprocessing takes place before files are sent to the browser. Tools such as LESS and Sass 
+                    compile source files into CSS on the web server or during the development/build process. The browser 
+                    receives only the finished CSS, which improves loading speed and reduces client-side processing. Because 
+                    of its better performance, scalability, and production readiness, server-side preprocessing is generally 
+                    the preferred approach for professional websites.</p>
+            </section>
+            <section>
+                <h2>LESS or SASS Features</h2>
+                <p>LESS and Sass are CSS preprocessors that add programming-like features to CSS, making stylesheets easier to 
+                    create, maintain, and reuse. Several key mechanisms make preprocessors powerful:</p>
+                <ul>
+                    <li>Variables store reusable values such as colors, font sizes, spacing, or dimensions. For example, a 
+                        variable can define a primary brand color and be referenced throughout the stylesheet. If the color 
+                        needs to change, the developer updates it in one location rather than editing multiple rules.</li>
+                    <li>Mixins allow developers to reuse groups of CSS properties. Instead of repeating the same code in 
+                        different selectors, a mixin can be created once and included wherever needed. This improves consistency 
+                        and reduces redundancy.</li>
+                    <li>Functions perform calculations or manipulate values. They can generate colors, adjust dimensions, or 
+                        calculate percentages automatically, making stylesheets more dynamic and efficient.</li>
+                    <li>Operators enable mathematical operations such as addition, subtraction, multiplication, and division. 
+                        Developers can calculate widths, margins, padding, and other measurements directly within the 
+                        stylesheet.</li>
+                    <li>Nested variables and nested rules improve organization by allowing variables and selectors to be 
+                        defined within related contexts. Child elements can inherit or access values from parent scopes, 
+                        creating a logical structure that mirrors the HTML document hierarchy.</li>
+                </ul>
+                <p>Together, these mechanisms increase code reusability, reduce maintenance effort, improve readability, and 
+                make large CSS projects more manageable.</p>
+            </section>
+        </main>
+        <footer>
+            <a href="#top" class="cta-btn">Back to Top</a>
+        </footer>
+    </body>
+</html>
